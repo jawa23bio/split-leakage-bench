@@ -1,5 +1,7 @@
 data/
-results/
+results/*
+!results/summary.md
+!results/leakage_summary.md
 tests/_synthetic/
 __pycache__/
 *.pyc
